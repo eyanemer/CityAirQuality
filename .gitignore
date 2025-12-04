@@ -1,0 +1,60 @@
+# ------------------------
+# Visual Studio
+# ------------------------
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# ------------------------
+# Build results
+# ------------------------
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+[Tt]emp/
+
+# Coverage / analysis
+*.coverage
+*.coveragexml
+TestResult*/ 
+*.codeanalysis
+
+# ------------------------
+# NuGet
+# ------------------------
+*.nupkg
+*.snupkg
+packages/
+*.nuget.props
+*.nuget.targets
+
+# ------------------------
+# IIS Express
+# ------------------------
+.vs/config/applicationhost.config
+
+# ------------------------
+# Rider / VS Code
+# ------------------------
+.idea/
+.vscode/
+
+# ------------------------
+# ASP.NET Core files
+# ------------------------
+appsettings.Development.json
+appsettings.Local.json
+
+# ------------------------
+# Others
+# ------------------------
+*.db
+*.sqlite
+*.mdf
+*.ldf
+*.cache
+*.pdb
+*.DS_Store

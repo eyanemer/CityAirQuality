@@ -1,0 +1,48 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36705.20 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherStationSimulator", "WeatherStationSimulator\WeatherStationSimulator.csproj", "{8B881694-C32F-4A0A-9A50-00662A6CB841}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AirQualityFilter", "AirQualityFilter\AirQualityFilter.csproj", "{3C1B8F01-0781-4779-8001-47F5F8FF28FA}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PollutionAlert", "PollutionAlert\PollutionAlert.csproj", "{09CE8F0E-96FC-47DC-9079-BE5410781172}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "CityAlertApp", "CityAlertApp\CityAlertApp.csproj", "{578834B0-BC48-44B6-8D12-CC171325AC6D}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Éléments de solution", "Éléments de solution", "{9C8CB701-102D-CF49-A3E0-89AC09D42C2C}"
+	ProjectSection(SolutionItems) = preProject
+		.gitignore = .gitignore
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{8B881694-C32F-4A0A-9A50-00662A6CB841}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8B881694-C32F-4A0A-9A50-00662A6CB841}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8B881694-C32F-4A0A-9A50-00662A6CB841}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8B881694-C32F-4A0A-9A50-00662A6CB841}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3C1B8F01-0781-4779-8001-47F5F8FF28FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3C1B8F01-0781-4779-8001-47F5F8FF28FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3C1B8F01-0781-4779-8001-47F5F8FF28FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3C1B8F01-0781-4779-8001-47F5F8FF28FA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{09CE8F0E-96FC-47DC-9079-BE5410781172}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{09CE8F0E-96FC-47DC-9079-BE5410781172}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{09CE8F0E-96FC-47DC-9079-BE5410781172}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{09CE8F0E-96FC-47DC-9079-BE5410781172}.Release|Any CPU.Build.0 = Release|Any CPU
+		{578834B0-BC48-44B6-8D12-CC171325AC6D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{578834B0-BC48-44B6-8D12-CC171325AC6D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{578834B0-BC48-44B6-8D12-CC171325AC6D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{578834B0-BC48-44B6-8D12-CC171325AC6D}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {10258968-C4C5-4069-AE00-142135B76B73}
+	EndGlobalSection
+EndGlobal
